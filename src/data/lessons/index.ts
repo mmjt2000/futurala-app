@@ -1,0 +1,44 @@
+import type { Lesson } from '../types';
+import { lenL1 } from './4to/lengua-espanola/l1-comprension';
+import { mateL1 } from './4to/matematica/l1-numeros';
+import { socialesL1 } from './4to/ciencias-sociales/l1-historia-rd';
+import { cienciasL1 } from './4to/ciencias-naturaleza/l1-celula';
+import { lenL2 } from './4to/lengua-espanola/l2-gramatica';
+import { mateL2 } from './4to/matematica/l2-geometria';
+import { socialesL2 } from './4to/ciencias-sociales/l2-geografia-rd';
+import { cienciasL2 } from './4to/ciencias-naturaleza/l2-materia-energia';
+import { lenL3 } from './4to/lengua-espanola/l3-ortografia';
+import { lenL4 } from './4to/lengua-espanola/l4-textos';
+import { mateL3 } from './4to/matematica/l3-ecuaciones';
+import { mateL4 } from './4to/matematica/l4-proporcionalidad';
+import { socialesL3 } from './4to/ciencias-sociales/l3-edad-media-moderna';
+import { socialesL4 } from './4to/ciencias-sociales/l4-democracia';
+import { cienciasL3 } from './4to/ciencias-naturaleza/l3-biologia-celula';
+import { cienciasL4 } from './4to/ciencias-naturaleza/l4-quimica-atomos';
+
+export const ALL_LESSONS: Lesson[] = [
+  lenL1,
+  lenL2,
+  lenL3,
+  lenL4,
+  mateL1,
+  mateL2,
+  mateL3,
+  mateL4,
+  socialesL1,
+  socialesL2,
+  socialesL3,
+  socialesL4,
+  cienciasL1,
+  cienciasL2,
+  cienciasL3,
+  cienciasL4,
+];
+
+export function getLessonsBySubject(subjectId: string): Lesson[] {
+  return ALL_LESSONS.filter((l) => l.subjectId === subjectId).sort((a, b) => a.order - b.order);
+}
+
+export function getLessonById(id: string): Lesson | undefined {
+  return ALL_LESSONS.find((l) => l.id === id);
+}
