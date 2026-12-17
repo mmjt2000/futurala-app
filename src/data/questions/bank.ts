@@ -1167,6 +1167,73 @@ export const ALL_QUESTIONS: Question[] = [
   { id: 'len-l7-q3', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l7', difficulty: 'intermedio', prompt: '¿Qué es una fábula?', options: [{ id: 'a', text: 'Un poema de amor.' }, { id: 'b', text: 'Un relato breve con animales y moraleja.' }, { id: 'c', text: 'Una obra de teatro.' }, { id: 'd', text: 'Una noticia periodística.' }], correctOptionId: 'b', explanation: 'La fábula es un relato breve con animales y moraleja.', tags: ['literatura'] },
   { id: 'len-l7-q4', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l7', difficulty: 'intermedio', prompt: '¿Quién escribió "Don Quijote de la Mancha"?', options: [{ id: 'a', text: 'William Shakespeare' }, { id: 'b', text: 'Miguel de Cervantes' }, { id: 'c', text: 'Gabriel García Márquez' }, { id: 'd', text: 'Juan Bosch' }], correctOptionId: 'b', explanation: 'Fue escrita por Miguel de Cervantes.', tags: ['literatura'] },
   { id: 'len-l7-q5', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l7', difficulty: 'avanzado', prompt: '¿Qué autor dominicano es reconocido como destacado cuentista?', options: [{ id: 'a', text: 'Juan Bosch' }, { id: 'b', text: 'Pedro Mir' }, { id: 'c', text: 'Salomé Ureña' }, { id: 'd', text: 'José Núñez de Cáceres' }], correctOptionId: 'a', explanation: 'Juan Bosch es reconocido como gran cuentista dominicano.', tags: ['literatura dominicana'] },
+
+  // ===== MATEMÁTICAS L8: Trigonometría básica =====
+  {
+    id: 'mate-l8-q1', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l8', difficulty: 'basico',
+    prompt: 'En un triángulo rectángulo, ¿cómo se llama el lado más largo, opuesto al ángulo recto?',
+    options: [
+      { id: 'a', text: 'Cateto opuesto' },
+      { id: 'b', text: 'Cateto adyacente' },
+      { id: 'c', text: 'Hipotenusa' },
+      { id: 'd', text: 'Altura' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'La hipotenusa es el lado más largo y está opuesta al ángulo de 90°.',
+    tags: ['trigonometria', 'triangulo rectangulo'],
+  },
+  {
+    id: 'mate-l8-q2', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l8', difficulty: 'basico',
+    prompt: '¿Cuál es la fórmula del seno de un ángulo θ?',
+    options: [
+      { id: 'a', text: 'Cateto opuesto / hipotenusa' },
+      { id: 'b', text: 'Cateto adyacente / hipotenusa' },
+      { id: 'c', text: 'Cateto opuesto / cateto adyacente' },
+      { id: 'd', text: 'Hipotenusa / cateto opuesto' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'sen(θ) = cateto opuesto / hipotenusa.',
+    tags: ['trigonometria', 'seno'],
+  },
+  {
+    id: 'mate-l8-q3', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l8', difficulty: 'intermedio',
+    prompt: 'En un triángulo rectángulo, el ángulo θ = 30° y la hipotenusa mide 10 cm. ¿Cuánto mide el cateto opuesto?',
+    options: [
+      { id: 'a', text: '5 cm' },
+      { id: 'b', text: '10 cm' },
+      { id: 'c', text: '8.66 cm' },
+      { id: 'd', text: '20 cm' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'sen(30°) = 1/2. opuesto = 10 × 1/2 = 5 cm.',
+    tags: ['trigonometria', 'seno', 'angulo notable'],
+  },
+  {
+    id: 'mate-l8-q4', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l8', difficulty: 'intermedio',
+    prompt: '¿Cuál es el valor de cos(60°)?',
+    options: [
+      { id: 'a', text: '1' },
+      { id: 'b', text: '1/2' },
+      { id: 'c', text: '√3/2' },
+      { id: 'd', text: '0' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'cos(60°) = 1/2, un valor notable que debes memorizar.',
+    tags: ['trigonometria', 'coseno', 'angulo notable'],
+  },
+  {
+    id: 'mate-l8-q5', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l8', difficulty: 'avanzado',
+    prompt: 'Un edificio proyecta una sombra de 20 m. El ángulo de elevación desde el extremo de la sombra hasta la parte superior es de 45°. ¿Cuál es la altura del edificio?',
+    options: [
+      { id: 'a', text: '10 m' },
+      { id: 'b', text: '20 m' },
+      { id: 'c', text: '40 m' },
+      { id: 'd', text: '28.28 m' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'tan(45°) = opuesto / adyacente = altura / 20. Como tan(45°) = 1, altura = 20 m.',
+    tags: ['trigonometria', 'tangente', 'problema'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1180,3 +1247,4 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+

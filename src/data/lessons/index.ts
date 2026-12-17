@@ -18,6 +18,7 @@ import { cienciasL4 } from './4to/ciencias-naturaleza/l4-quimica-atomos';
 import { mateL5 } from './4to/matematica/l5-estadistica';
 import { mateL6 } from './4to/matematica/l6-funciones-patrones';
 import { mateL7 } from './4to/matematica/l7-numeros-enteros';
+import { mateL8 } from './4to/matematica/l8-trigonometria';
 import { cienciasL5 } from './4to/ciencias-naturaleza/l5-sistemas-cuerpo';
 import { cienciasL6 } from './4to/ciencias-naturaleza/l6-ecosistemas';
 import { cienciasL7 } from './4to/ciencias-naturaleza/l7-fuerza-movimiento';
@@ -43,6 +44,7 @@ export const ALL_LESSONS: Lesson[] = [
   mateL5,
   mateL6,
   mateL7,
+  mateL8,
   socialesL1,
   socialesL2,
   socialesL3,
@@ -66,3 +68,4 @@ export function getLessonsBySubject(subjectId: string): Lesson[] {
 export function getLessonById(id: string): Lesson | undefined {
   return ALL_LESSONS.find((l) => l.id === id);
 }
+
