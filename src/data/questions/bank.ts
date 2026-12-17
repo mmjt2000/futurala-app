@@ -1,6 +1,9 @@
 ﻿import type { Question } from '../types';
+import { EXTRA_QUESTIONS } from './bank-l5-l7';
 
 export const ALL_QUESTIONS: Question[] = [
+  ...EXTRA_QUESTIONS,
+
   // ===== LENGUA ESPAÃ‘OLA L1: ComprensiÃ³n lectora =====
   {
     id: 'lengua-l1-q1',
@@ -1621,6 +1624,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 
