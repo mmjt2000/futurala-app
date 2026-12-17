@@ -1502,6 +1502,73 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'La Guerra de Abril de 1965 llevó a la intervención militar de Estados Unidos en el país.',
     tags: ['historia dominicana', 'guerra de abril'],
   },
+
+  // ===== MATEMÁTICAS L9: Geometría analítica =====
+  {
+    id: 'mate-l9-q1', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l9', difficulty: 'basico',
+    prompt: '¿Cómo se llama el punto donde se cruzan los ejes del plano cartesiano?',
+    options: [
+      { id: 'a', text: 'Vértice' },
+      { id: 'b', text: 'Origen' },
+      { id: 'c', text: 'Intersección' },
+      { id: 'd', text: 'Eje' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'El origen es el punto (0, 0) donde se cruzan los ejes x e y.',
+    tags: ['geometria analitica', 'plano cartesiano'],
+  },
+  {
+    id: 'mate-l9-q2', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l9', difficulty: 'basico',
+    prompt: '¿Cuál es la fórmula para calcular la distancia entre dos puntos A(x₁, y₁) y B(x₂, y₂)?',
+    options: [
+      { id: 'a', text: 'd = (x₂ - x₁) + (y₂ - y₁)' },
+      { id: 'b', text: 'd = √((x₂ - x₁)² + (y₂ - y₁)²)' },
+      { id: 'c', text: 'd = (y₂ - y₁) / (x₂ - x₁)' },
+      { id: 'd', text: 'd = x₂ + x₁ + y₂ + y₁' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'La distancia se calcula con el teorema de Pitágoras: d = √((x₂-x₁)² + (y₂-y₁)²).',
+    tags: ['geometria analitica', 'distancia'],
+  },
+  {
+    id: 'mate-l9-q3', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l9', difficulty: 'intermedio',
+    prompt: 'Calcula la distancia entre A(1, 2) y B(4, 6).',
+    options: [
+      { id: 'a', text: '3' },
+      { id: 'b', text: '5' },
+      { id: 'c', text: '7' },
+      { id: 'd', text: '25' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'd = √((4-1)² + (6-2)²) = √(9 + 16) = √25 = 5.',
+    tags: ['geometria analitica', 'distancia'],
+  },
+  {
+    id: 'mate-l9-q4', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l9', difficulty: 'intermedio',
+    prompt: '¿Cuál es la pendiente de la recta que pasa por A(1, 2) y B(4, 6)?',
+    options: [
+      { id: 'a', text: '4/3' },
+      { id: 'b', text: '3/4' },
+      { id: 'c', text: '2' },
+      { id: 'd', text: '5' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'm = (6-2)/(4-1) = 4/3.',
+    tags: ['geometria analitica', 'pendiente'],
+  },
+  {
+    id: 'mate-l9-q5', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l9', difficulty: 'avanzado',
+    prompt: 'Si una recta tiene pendiente negativa, ¿cómo es su inclinación?',
+    options: [
+      { id: 'a', text: 'Sube de izquierda a derecha.' },
+      { id: 'b', text: 'Baja de izquierda a derecha.' },
+      { id: 'c', text: 'Es horizontal.' },
+      { id: 'd', text: 'Es vertical.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'Una pendiente negativa indica que la recta baja de izquierda a derecha.',
+    tags: ['geometria analitica', 'pendiente'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1515,6 +1582,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 
