@@ -24,12 +24,18 @@ import { cienciasL7 } from './4to/ciencias-naturaleza/l7-fuerza-movimiento';
 import { socialesL5 } from './4to/ciencias-sociales/l5-independencia';
 import { socialesL6 } from './4to/ciencias-sociales/l6-economia-rd';
 import { socialesL7 } from './4to/ciencias-sociales/l7-geografia-mundial';
+import { lenL5 } from './4to/lengua-espanola/l5-figuras-literarias';
+import { lenL6 } from './4to/lengua-espanola/l6-redaccion';
+import { lenL7 } from './4to/lengua-espanola/l7-literatura';
 
 export const ALL_LESSONS: Lesson[] = [
   lenL1,
   lenL2,
   lenL3,
   lenL4,
+  lenL5,
+  lenL6,
+  lenL7,
   mateL1,
   mateL2,
   mateL3,
