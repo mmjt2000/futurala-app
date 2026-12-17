@@ -1435,6 +1435,73 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'El artículo de opinión expresa el punto de vista del autor sobre un tema de actualidad para persuadir o reflexionar.',
     tags: ['generos textuales', 'opinion'],
   },
+
+  // ===== CIENCIAS SOCIALES L9: Era de Trujillo (1930-1961) =====
+  {
+    id: 'soc-l9-q1', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l9', difficulty: 'basico',
+    prompt: '¿Quién gobernó la República Dominicana como dictador entre 1930 y 1961?',
+    options: [
+      { id: 'a', text: 'Rafael Leónidas Trujillo' },
+      { id: 'b', text: 'Juan Bosch' },
+      { id: 'c', text: 'Joaquín Balaguer' },
+      { id: 'd', text: 'Ulises Heureaux' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'Rafael Leónidas Trujillo gobernó como dictador entre 1930 y 1961.',
+    tags: ['historia dominicana', 'trujillo'],
+  },
+  {
+    id: 'soc-l9-q2', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l9', difficulty: 'basico',
+    prompt: '¿En qué año fue asesinado Trujillo?',
+    options: [
+      { id: 'a', text: '1937' },
+      { id: 'b', text: '1961' },
+      { id: 'c', text: '1965' },
+      { id: 'd', text: '1978' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'Trujillo fue asesinado el 30 de mayo de 1961 en una emboscada en Santo Domingo.',
+    tags: ['historia dominicana', 'trujillo'],
+  },
+  {
+    id: 'soc-l9-q3', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l9', difficulty: 'intermedio',
+    prompt: '¿Qué acontecimiento ocurrió en 1937 durante la Era de Trujillo?',
+    options: [
+      { id: 'a', text: 'La independencia de Haití.' },
+      { id: 'b', text: 'La Masacre del Perejil.' },
+      { id: 'c', text: 'La Guerra de Abril.' },
+      { id: 'd', text: 'La Restauración.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'En 1937 ocurrió la Masacre del Perejil, donde miles de haitianos fueron asesinados en la frontera.',
+    tags: ['historia dominicana', 'masacre del perejil'],
+  },
+  {
+    id: 'soc-l9-q4', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l9', difficulty: 'intermedio',
+    prompt: '¿Qué presidente gobernó la República Dominicana entre 1966 y 1978?',
+    options: [
+      { id: 'a', text: 'Juan Bosch' },
+      { id: 'b', text: 'Joaquín Balaguer' },
+      { id: 'c', text: 'Trujillo' },
+      { id: 'd', text: 'Ulises Heureaux' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'Joaquín Balaguer gobernó entre 1966 y 1978, y luego entre 1986 y 1996.',
+    tags: ['historia dominicana', 'balaguer'],
+  },
+  {
+    id: 'soc-l9-q5', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l9', difficulty: 'avanzado',
+    prompt: '¿Qué conflicto ocurrió en 1965 y llevó a la intervención militar de Estados Unidos en la República Dominicana?',
+    options: [
+      { id: 'a', text: 'La Guerra de Restauración.' },
+      { id: 'b', text: 'La Guerra de Abril.' },
+      { id: 'c', text: 'La Masacre del Perejil.' },
+      { id: 'd', text: 'La Guerra de la Independencia.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'La Guerra de Abril de 1965 llevó a la intervención militar de Estados Unidos en el país.',
+    tags: ['historia dominicana', 'guerra de abril'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1448,6 +1515,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 
