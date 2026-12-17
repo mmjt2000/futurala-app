@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const socialesL4: Lesson = {
   id: 'soc-l4',
   subjectId: 'ciencias-sociales',
+  grade: '4to',
   order: 4,
   title: 'Formación ciudadana y democracia',
   objective: 'Comprender los principios de la democracia, los derechos y deberes ciudadanos y los mecanismos de participación.',

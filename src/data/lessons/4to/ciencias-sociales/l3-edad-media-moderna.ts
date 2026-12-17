@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const socialesL3: Lesson = {
   id: 'soc-l3',
   subjectId: 'ciencias-sociales',
+  grade: '4to',
   order: 3,
   title: 'Historia universal: Edad Media y Edad Moderna',
   objective: 'Comprender los principales procesos de la Edad Media y la Edad Moderna y su impacto en el mundo actual.',

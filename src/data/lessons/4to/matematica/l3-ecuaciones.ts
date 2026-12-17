@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const mateL3: Lesson = {
   id: 'mate-l3',
   subjectId: 'matematicas',
+  grade: '4to',
   order: 3,
   title: 'Álgebra: ecuaciones de primer grado',
   objective: 'Resolver ecuaciones lineales de la forma ax + b = c, despejando la incógnita y verificando el resultado.',

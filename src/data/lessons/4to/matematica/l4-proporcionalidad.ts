@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const mateL4: Lesson = {
   id: 'mate-l4',
   subjectId: 'matematicas',
+  grade: '4to',
   order: 4,
   title: 'Proporcionalidad, porcentajes y regla de tres',
   objective: 'Resolver problemas de porcentajes, proporciones y regla de tres simple en contextos cotidianos.',

@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const lenL3: Lesson = {
   id: 'len-l3',
   subjectId: 'lengua-espanola',
+  grade: '4to',
   order: 3,
   title: 'Ortografía y acentuación: agudas, graves y esdrújulas',
   objective: 'Clasificar palabras según su acento (agudas, graves, esdrújulas) y aplicar correctamente la tilde según las reglas.',

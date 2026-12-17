@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const mateL2: Lesson = {
   id: 'mate-l2',
   subjectId: 'matematicas',
+  grade: '4to',
   order: 2,
   title: 'Geometría: perímetros, áreas y el teorema de Pitágoras',
   objective: 'Calcular perímetros y áreas de figuras básicas y aplicar el teorema de Pitágoras en triángulos rectángulos.',

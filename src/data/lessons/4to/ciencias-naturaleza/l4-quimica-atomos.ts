@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const cienciasL4: Lesson = {
   id: 'nat-l4',
   subjectId: 'ciencias-naturaleza',
+  grade: '4to',
   order: 4,
   title: 'Química: átomos, elementos y tabla periódica',
   objective: 'Comprender la estructura del átomo y cómo se organizan los elementos en la tabla periódica.',

@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const cienciasL2: Lesson = {
   id: 'nat-l2',
   subjectId: 'ciencias-naturaleza',
+  grade: '4to',
   order: 2,
   title: 'Transformación de la materia y la energía',
   objective: 'Comprender los cambios físicos y químicos de la materia y las transformaciones de la energía.',

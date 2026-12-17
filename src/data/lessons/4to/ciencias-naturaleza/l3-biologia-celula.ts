@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const cienciasL3: Lesson = {
   id: 'nat-l3',
   subjectId: 'ciencias-naturaleza',
+  grade: '4to',
   order: 3,
   title: 'Biología: la célula y los seres vivos',
   objective: 'Identificar las partes principales de la célula y comprender sus funciones básicas.',

@@ -473,7 +473,7 @@ export const ALL_QUESTIONS: Question[] = [
 
   // --- MATEMÁTICA L2 ---
   {
-    id: 'mate-l2-q1', subjectId: 'matematica', lessonId: 'mate-l2', difficulty: 'basico',
+    id: 'mate-l2-q1', subjectId: 'matematicas', lessonId: 'mate-l2', difficulty: 'basico',
     prompt: '¿Cuál es el área de un cuadrado cuyo lado mide 6 cm?',
     options: [
       { id: 'a', text: '12 cm²' },
@@ -486,7 +486,7 @@ export const ALL_QUESTIONS: Question[] = [
     tags: ['geometria', 'area', 'cuadrado'],
   },
   {
-    id: 'mate-l2-q2', subjectId: 'matematica', lessonId: 'mate-l2', difficulty: 'basico',
+    id: 'mate-l2-q2', subjectId: 'matematicas', lessonId: 'mate-l2', difficulty: 'basico',
     prompt: '¿Cuál es el perímetro de un rectángulo de 10 m de base y 4 m de altura?',
     options: [
       { id: 'a', text: '40 m' },
@@ -499,7 +499,7 @@ export const ALL_QUESTIONS: Question[] = [
     tags: ['geometria', 'perimetro', 'rectangulo'],
   },
   {
-    id: 'mate-l2-q3', subjectId: 'matematica', lessonId: 'mate-l2', difficulty: 'intermedio',
+    id: 'mate-l2-q3', subjectId: 'matematicas', lessonId: 'mate-l2', difficulty: 'intermedio',
     prompt: 'Un triángulo tiene una base de 12 cm y una altura de 8 cm. ¿Cuál es su área?',
     options: [
       { id: 'a', text: '96 cm²' },
@@ -512,7 +512,7 @@ export const ALL_QUESTIONS: Question[] = [
     tags: ['geometria', 'area', 'triangulo'],
   },
   {
-    id: 'mate-l2-q4', subjectId: 'matematica', lessonId: 'mate-l2', difficulty: 'intermedio',
+    id: 'mate-l2-q4', subjectId: 'matematicas', lessonId: 'mate-l2', difficulty: 'intermedio',
     prompt: 'Un triángulo rectángulo tiene catetos de 6 cm y 8 cm. ¿Cuánto mide la hipotenusa?',
     options: [
       { id: 'a', text: '10 cm' },
@@ -525,7 +525,7 @@ export const ALL_QUESTIONS: Question[] = [
     tags: ['geometria', 'pitagoras', 'hipotenusa'],
   },
   {
-    id: 'mate-l2-q5', subjectId: 'matematica', lessonId: 'mate-l2', difficulty: 'avanzado',
+    id: 'mate-l2-q5', subjectId: 'matematicas', lessonId: 'mate-l2', difficulty: 'avanzado',
     prompt: 'En un triángulo rectángulo, la hipotenusa mide 13 cm y un cateto mide 5 cm. ¿Cuánto mide el otro cateto?',
     options: [
       { id: 'a', text: '12 cm' },

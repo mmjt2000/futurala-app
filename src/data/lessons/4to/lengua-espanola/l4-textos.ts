@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const lenL4: Lesson = {
   id: 'len-l4',
   subjectId: 'lengua-espanola',
+  grade: '4to',
   order: 4,
   title: 'Textos informativos y de opinión: hechos y opiniones',
   objective: 'Distinguir entre hechos y opiniones, e identificar el propósito de textos informativos y de opinión.',

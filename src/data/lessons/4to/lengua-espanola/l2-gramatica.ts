@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const lenL2: Lesson = {
   id: 'len-l2',
   subjectId: 'lengua-espanola',
+  grade: '4to',
   order: 2,
   title: 'Gramática: sujeto, predicado y concordancia',
   objective: 'Identificar el sujeto y el predicado en una oración, y aplicar la concordancia entre sujeto y verbo.',

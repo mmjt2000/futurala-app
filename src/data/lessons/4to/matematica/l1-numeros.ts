@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const mateL1: Lesson = {
   id: 'mate-l1',
   subjectId: 'matematicas',
+  grade: '4to',
   order: 1,
   title: 'Números naturales, fracciones y decimales',
   objective: 'Operar con números naturales, fracciones y decimales en contextos cotidianos.',

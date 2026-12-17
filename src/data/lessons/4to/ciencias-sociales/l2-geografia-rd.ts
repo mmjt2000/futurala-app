@@ -3,6 +3,7 @@ import type { Lesson } from '../../../types';
 export const socialesL2: Lesson = {
   id: 'soc-l2',
   subjectId: 'ciencias-sociales',
+  grade: '4to',
   order: 2,
   title: 'Geografía de la República Dominicana: relieve, clima y regiones',
   objective: 'Identificar las principales regiones geográficas de la República Dominicana y sus características de relieve y clima.',
