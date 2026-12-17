@@ -1368,6 +1368,73 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'La Guardia Nacional fue creada durante la ocupación y fue el germen de la policía y el ejército dominicano.',
     tags: ['historia dominicana', 'guardia nacional'],
   },
+
+  // ===== LENGUA ESPAÑOLA L8: Géneros textuales =====
+  {
+    id: 'len-l8-q1', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l8', difficulty: 'basico',
+    prompt: '¿Qué tipo de texto narra hechos reales en orden cronológico con la valoración del autor?',
+    options: [
+      { id: 'a', text: 'Crónica' },
+      { id: 'b', text: 'Receta' },
+      { id: 'c', text: 'Informe' },
+      { id: 'd', text: 'Fábula' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'La crónica narra hechos reales en orden cronológico e incluye la valoración del cronista.',
+    tags: ['generos textuales', 'cronica'],
+  },
+  {
+    id: 'len-l8-q2', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l8', difficulty: 'basico',
+    prompt: '¿Cuál es el propósito principal de un texto instructivo?',
+    options: [
+      { id: 'a', text: 'Expresar sentimientos.' },
+      { id: 'b', text: 'Indicar pasos ordenados para realizar una tarea.' },
+      { id: 'c', text: 'Narrar una historia ficticia.' },
+      { id: 'd', text: 'Presentar una opinión personal.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'El texto instructivo indica pasos ordenados para realizar una tarea (receta, manual, etc.).',
+    tags: ['generos textuales', 'instructivo'],
+  },
+  {
+    id: 'len-l8-q3', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l8', difficulty: 'intermedio',
+    prompt: '¿Qué palabras son conectores de secuencia típicos de un texto instructivo?',
+    options: [
+      { id: 'a', text: 'Sin embargo, no obstante' },
+      { id: 'b', text: 'Primero, luego, después, finalmente' },
+      { id: 'c', text: 'Porque, ya que, debido a' },
+      { id: 'd', text: 'En mi opinión, creo que' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'Los conectores de secuencia ordenan los pasos: primero, luego, después, finalmente.',
+    tags: ['generos textuales', 'instructivo', 'conectores'],
+  },
+  {
+    id: 'len-l8-q4', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l8', difficulty: 'intermedio',
+    prompt: '¿Cuál es la estructura básica de un informe de investigación?',
+    options: [
+      { id: 'a', text: 'Inicio, nudo y desenlace.' },
+      { id: 'b', text: 'Introducción, metodología, resultados y conclusiones.' },
+      { id: 'c', text: 'Saludo, cuerpo y despedida.' },
+      { id: 'd', text: 'Versos y estrofas.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'El informe de investigación incluye introducción, metodología, resultados y conclusiones.',
+    tags: ['generos textuales', 'informe'],
+  },
+  {
+    id: 'len-l8-q5', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l8', difficulty: 'avanzado',
+    prompt: '¿Qué tipo de texto expresa el punto de vista del autor sobre un tema de actualidad con el fin de persuadir?',
+    options: [
+      { id: 'a', text: 'Crónica' },
+      { id: 'b', text: 'Texto instructivo' },
+      { id: 'c', text: 'Artículo de opinión' },
+      { id: 'd', text: 'Informe de investigación' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'El artículo de opinión expresa el punto de vista del autor sobre un tema de actualidad para persuadir o reflexionar.',
+    tags: ['generos textuales', 'opinion'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1381,6 +1448,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 

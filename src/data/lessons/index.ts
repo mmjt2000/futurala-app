@@ -30,6 +30,7 @@ import { socialesL8 } from './4to/ciencias-sociales/l8-historia-siglo-xx';
 import { lenL5 } from './4to/lengua-espanola/l5-figuras-literarias';
 import { lenL6 } from './4to/lengua-espanola/l6-redaccion';
 import { lenL7 } from './4to/lengua-espanola/l7-literatura';
+import { lenL8 } from './4to/lengua-espanola/l8-generos-textuales';
 
 export const ALL_LESSONS: Lesson[] = [
   lenL1,
@@ -39,6 +40,7 @@ export const ALL_LESSONS: Lesson[] = [
   lenL5,
   lenL6,
   lenL7,
+  lenL8,
   mateL1,
   mateL2,
   mateL3,
@@ -72,6 +74,7 @@ export function getLessonsBySubject(subjectId: string): Lesson[] {
 export function getLessonById(id: string): Lesson | undefined {
   return ALL_LESSONS.find((l) => l.id === id);
 }
+
 
 
 
