@@ -41,9 +41,10 @@ export const cienciasL9: Lesson = {
     'Ley de Boyle: P₁V₁ = P₂V₂.',
     'Temperatura en kelvin: K = °C + 273.',
   ],
-  questionIds: ['nat-l9-q1', 'nat-l9-q2', 'nat-l9-q3', 'nat-l9-q4', 'nat-l9-q5'],
+  questionIds: ['nat-l9-q1', 'nat-l9-q2', 'nat-l9-q3', 'nat-l9-q4', 'nat-l9-q5', 'nat-l9-q6', 'nat-l9-q7', 'nat-l9-q8'],
   reviewTips: [
     'Diferencia exotérmica (libera calor) de endotérmica (absorbe calor).',
     'Recuerda convertir la temperatura a kelvin antes de usar las leyes de los gases.',
   ],
 };
+

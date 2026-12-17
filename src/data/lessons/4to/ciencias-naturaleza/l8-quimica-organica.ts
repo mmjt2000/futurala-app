@@ -41,9 +41,10 @@ export const cienciasL8: Lesson = {
     'Alquenos: doble enlace (CnH2n).',
     'Alquinos: triple enlace (CnH2n-2).',
   ],
-  questionIds: ['nat-l8-q1', 'nat-l8-q2', 'nat-l8-q3', 'nat-l8-q4', 'nat-l8-q5'],
+  questionIds: ['nat-l8-q1', 'nat-l8-q2', 'nat-l8-q3', 'nat-l8-q4', 'nat-l8-q5', 'nat-l8-q6', 'nat-l8-q7', 'nat-l8-q8'],
   reviewTips: [
     'Memoriza las fórmulas generales de alcanos, alquenos y alquinos.',
     'Identifica el tipo de enlace (simple, doble, triple) en cada hidrocarburo.',
   ],
 };
+

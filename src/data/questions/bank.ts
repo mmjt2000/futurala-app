@@ -1785,6 +1785,88 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'En una recta vertical, x₂ = x₁, por lo que la división entre cero hace la pendiente indefinida.',
     tags: ['geometria analitica', 'pendiente'],
   },
+
+  // ===== CIENCIAS DE LA NATURALEZA L8 (refuerzo): Química orgánica =====
+  {
+    id: 'nat-l8-q6', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l8', difficulty: 'intermedio',
+    prompt: '¿Cuál es la fórmula general de los alcanos?',
+    options: [
+      { id: 'a', text: 'CnH2n' },
+      { id: 'b', text: 'CnH2n+2' },
+      { id: 'c', text: 'CnH2n-2' },
+      { id: 'd', text: 'CnHn' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'Los alcanos tienen solo enlaces simples y su fórmula general es CnH2n+2.',
+    tags: ['quimica organica', 'alcanos'],
+  },
+  {
+    id: 'nat-l8-q7', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l8', difficulty: 'avanzado',
+    prompt: '¿Cuántos hidrógenos tiene el propano (C3H__) según la fórmula de los alcanos?',
+    options: [
+      { id: 'a', text: '6' },
+      { id: 'b', text: '8' },
+      { id: 'c', text: '10' },
+      { id: 'd', text: '12' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'CnH2n+2 con n=3 → C3H(2×3+2) = C3H8. El propano tiene 8 hidrógenos.',
+    tags: ['quimica organica', 'alcanos'],
+  },
+  {
+    id: 'nat-l8-q8', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l8', difficulty: 'avanzado',
+    prompt: '¿Qué tipo de enlace tiene el eteno (C2H4)?',
+    options: [
+      { id: 'a', text: 'Un enlace triple C≡C.' },
+      { id: 'b', text: 'Un enlace doble C=C.' },
+      { id: 'c', text: 'Solo enlaces simples C-C.' },
+      { id: 'd', text: 'Un enlace iónico.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'El eteno (C2H4) tiene un doble enlace C=C y pertenece a los alquenos.',
+    tags: ['quimica organica', 'alquenos'],
+  },
+
+  // ===== CIENCIAS DE LA NATURALEZA L9 (refuerzo): Termoquímica y gases =====
+  {
+    id: 'nat-l9-q6', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l9', difficulty: 'intermedio',
+    prompt: '¿Qué tipo de reacción es la fotosíntesis?',
+    options: [
+      { id: 'a', text: 'Exotérmica (libera calor).' },
+      { id: 'b', text: 'Endotérmica (absorbe calor).' },
+      { id: 'c', text: 'Neutra (no intercambia energía).' },
+      { id: 'd', text: 'Nuclear.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'La fotosíntesis absorbe energía luminosa y calor, por lo que es endotérmica (ΔH > 0).',
+    tags: ['termoquimica', 'endotermica'],
+  },
+  {
+    id: 'nat-l9-q7', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l9', difficulty: 'avanzado',
+    prompt: 'Según la Ley de Charles, si un gas ocupa 3 L a 300 K y se calienta a 600 K (presión constante), ¿cuál es su nuevo volumen?',
+    options: [
+      { id: 'a', text: '1.5 L' },
+      { id: 'b', text: '3 L' },
+      { id: 'c', text: '6 L' },
+      { id: 'd', text: '9 L' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'Ley de Charles: V₁/T₁ = V₂/T₂ → 3/300 = V₂/600 → V₂ = (3×600)/300 = 6 L.',
+    tags: ['gases', 'ley de charles'],
+  },
+  {
+    id: 'nat-l9-q8', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l9', difficulty: 'avanzado',
+    prompt: 'En la ecuación PV = nRT, ¿qué representa la letra R?',
+    options: [
+      { id: 'a', text: 'La presión del gas.' },
+      { id: 'b', text: 'El volumen del recipiente.' },
+      { id: 'c', text: 'La constante de los gases ideales.' },
+      { id: 'd', text: 'La temperatura en kelvin.' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'R es la constante de los gases ideales (0.0821 L·atm/(mol·K)).',
+    tags: ['gases', 'ley de gases ideales'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1798,6 +1880,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 
