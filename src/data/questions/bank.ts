@@ -1949,6 +1949,88 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'La dictadura de Trujillo se basó en el culto a la personalidad, el terror, la censura y el control de la economía.',
     tags: ['historia dominicana', 'trujillo'],
   },
+
+  // ===== LENGUA ESPAÑOLA L8 (refuerzo): Géneros textuales =====
+  {
+    id: 'len-l8-q6', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l8', difficulty: 'intermedio',
+    prompt: '¿Qué tipo de lenguaje debe usarse en un informe de investigación?',
+    options: [
+      { id: 'a', text: 'Lenguaje poético y figurado.' },
+      { id: 'b', text: 'Lenguaje objetivo y con datos verificables.' },
+      { id: 'c', text: 'Lenguaje coloquial y relajado.' },
+      { id: 'd', text: 'Lenguaje humorístico.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'El informe de investigación usa lenguaje objetivo, claro y con datos verificables.',
+    tags: ['generos textuales', 'informe'],
+  },
+  {
+    id: 'len-l8-q7', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l8', difficulty: 'avanzado',
+    prompt: '¿Cuál de estos textos es un ejemplo de crónica?',
+    options: [
+      { id: 'a', text: 'Una receta de cocina.' },
+      { id: 'b', text: 'La narración detallada de un partido de béisbol con la valoración del cronista.' },
+      { id: 'c', text: 'Un manual de instrucciones para armar un mueble.' },
+      { id: 'd', text: 'Un informe con gráficos estadísticos.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'La crónica deportiva narra los hechos en orden cronológico e incluye la valoración del cronista.',
+    tags: ['generos textuales', 'cronica'],
+  },
+  {
+    id: 'len-l8-q8', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l8', difficulty: 'avanzado',
+    prompt: 'En un texto instructivo, ¿qué modo verbal se usa con frecuencia para indicar los pasos?',
+    options: [
+      { id: 'a', text: 'Subjuntivo.' },
+      { id: 'b', text: 'Imperativo o infinitivo.' },
+      { id: 'c', text: 'Condicional.' },
+      { id: 'd', text: 'Participio.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'El texto instructivo usa verbos en imperativo ("mezcle") o infinitivo ("mezclar") para indicar los pasos.',
+    tags: ['generos textuales', 'instructivo'],
+  },
+
+  // ===== LENGUA ESPAÑOLA L9 (refuerzo): Poesía satírica y novela =====
+  {
+    id: 'len-l9-q6', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l9', difficulty: 'intermedio',
+    prompt: '¿Cuál es la rima de la décima espinela?',
+    options: [
+      { id: 'a', text: 'AABBCCDDEE' },
+      { id: 'b', text: 'ABBAACCDDC' },
+      { id: 'c', text: 'ABABABABAB' },
+      { id: 'd', text: 'AABBAACCDD' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'La décima espinela tiene rima consonante ABBAACCDDC (10 versos octosílabos).',
+    tags: ['poesia', 'decima espinela'],
+  },
+  {
+    id: 'len-l9-q7', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l9', difficulty: 'avanzado',
+    prompt: '¿Cuál de estos elementos NO forma parte de la estructura de una novela?',
+    options: [
+      { id: 'a', text: 'Narrador' },
+      { id: 'b', text: 'Personajes' },
+      { id: 'c', text: 'Tiempo y espacio' },
+      { id: 'd', text: 'Moraleja final' },
+    ],
+    correctOptionId: 'd',
+    explanation: 'La moraleja es propia de la fábula, no de la novela. La novela tiene narrador, personajes, acción, tiempo, espacio y tema.',
+    tags: ['novela'],
+  },
+  {
+    id: 'len-l9-q8', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l9', difficulty: 'avanzado',
+    prompt: '¿Cuál de las siguientes obras es una novela dominicana?',
+    options: [
+      { id: 'a', text: '"Over" de Ramón Marrero Aristy' },
+      { id: 'b', text: '"La cáscara de la habichuela" de Juan Antonio Alix' },
+      { id: 'c', text: '"Hay un país en el mundo" de Pedro Mir' },
+      { id: 'd', text: '"Canto a la bandera" de Salomé Ureña' },
+    ],
+    correctOptionId: 'a',
+    explanation: '"Over" (1937) de Ramón Marrero Aristy es una novela representativa de la narrativa dominicana.',
+    tags: ['novela dominicana'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1962,6 +2044,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 

@@ -39,9 +39,10 @@ export const lenL9: Lesson = {
     'Novela: género narrativo extenso y complejo.',
     'Elementos: narrador, personajes, acción, tiempo, espacio, tema.',
   ],
-  questionIds: ['len-l9-q1', 'len-l9-q2', 'len-l9-q3', 'len-l9-q4', 'len-l9-q5'],
+  questionIds: ['len-l9-q1', 'len-l9-q2', 'len-l9-q3', 'len-l9-q4', 'len-l9-q5', 'len-l9-q6', 'len-l9-q7', 'len-l9-q8'],
   reviewTips: [
     'Lee algunas décimas de Juan Antonio Alix.',
     'Diferencia cuento y novela por su extensión y complejidad.',
   ],
 };
+

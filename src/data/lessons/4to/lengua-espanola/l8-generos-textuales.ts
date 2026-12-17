@@ -39,9 +39,10 @@ export const lenL8: Lesson = {
     'Artículo de opinión: punto de vista del autor.',
     'Conectores de secuencia: primero, luego, después, finalmente.',
   ],
-  questionIds: ['len-l8-q1', 'len-l8-q2', 'len-l8-q3', 'len-l8-q4', 'len-l8-q5'],
+  questionIds: ['len-l8-q1', 'len-l8-q2', 'len-l8-q3', 'len-l8-q4', 'len-l8-q5', 'len-l8-q6', 'len-l8-q7', 'len-l8-q8'],
   reviewTips: [
     'Identifica el propósito de cada tipo de texto.',
     'Reconoce los conectores de secuencia en textos instructivos.',
   ],
 };
+
