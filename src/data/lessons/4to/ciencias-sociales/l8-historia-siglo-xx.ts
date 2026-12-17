@@ -38,9 +38,10 @@ export const socialesL8: Lesson = {
     '1905: control de las aduanas por EE. UU.',
     '1916-1924: ocupación militar estadounidense.',
   ],
-  questionIds: ['soc-l8-q1', 'soc-l8-q2', 'soc-l8-q3', 'soc-l8-q4', 'soc-l8-q5'],
+  questionIds: ['soc-l8-q1', 'soc-l8-q2', 'soc-l8-q3', 'soc-l8-q4', 'soc-l8-q5', 'soc-l8-q6', 'soc-l8-q7', 'soc-l8-q8'],
   reviewTips: [
     'Diferencia entre el período de Heureaux y el de los caudillos posteriores.',
     'Relaciona el Corolario Roosevelt con la ocupación de 1916.',
   ],
 };
+

@@ -1867,6 +1867,88 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'R es la constante de los gases ideales (0.0821 L·atm/(mol·K)).',
     tags: ['gases', 'ley de gases ideales'],
   },
+
+  // ===== CIENCIAS SOCIALES L8 (refuerzo): Historia RD 1865-1916 =====
+  {
+    id: 'soc-l8-q6', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l8', difficulty: 'intermedio',
+    prompt: '¿Qué acontecimiento ocurrió en la República Dominicana en 1865?',
+    options: [
+      { id: 'a', text: 'La Restauración de la República.' },
+      { id: 'b', text: 'La independencia de Haití.' },
+      { id: 'c', text: 'La ocupación americana.' },
+      { id: 'd', text: 'El asesinato de Trujillo.' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'En 1865 culminó la Guerra de la Restauración, recuperando la independencia perdida tras la anexión a España (1861-1865).',
+    tags: ['historia dominicana', 'restauracion'],
+  },
+  {
+    id: 'soc-l8-q7', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l8', difficulty: 'avanzado',
+    prompt: '¿Qué sector económico controló Estados Unidos en la República Dominicana en 1905?',
+    options: [
+      { id: 'a', text: 'La agricultura.' },
+      { id: 'b', text: 'Las aduanas.' },
+      { id: 'c', text: 'La educación.' },
+      { id: 'd', text: 'El turismo.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'En 1905, EE. UU. tomó el control de las aduanas dominicanas para asegurar el pago de la deuda externa.',
+    tags: ['historia dominicana', 'aduanas'],
+  },
+  {
+    id: 'soc-l8-q8', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l8', difficulty: 'avanzado',
+    prompt: '¿Qué caracterizó el período posterior a la muerte de Ulises Heureaux (1899)?',
+    options: [
+      { id: 'a', text: 'Una etapa de estabilidad política y crecimiento.' },
+      { id: 'b', text: 'Una crisis política y económica con caudillos regionales.' },
+      { id: 'c', text: 'La independencia definitiva del país.' },
+      { id: 'd', text: 'La anexión a Estados Unidos.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'Tras el magnicidio de Heureaux en 1899, el país vivió una crisis política y económica con luchas entre caudillos regionales ("bolos").',
+    tags: ['historia dominicana', 'caudillismo'],
+  },
+
+  // ===== CIENCIAS SOCIALES L9 (refuerzo): Era de Trujillo =====
+  {
+    id: 'soc-l9-q6', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l9', difficulty: 'intermedio',
+    prompt: '¿Qué organización internacional condenó al régimen de Trujillo en 1960?',
+    options: [
+      { id: 'a', text: 'La ONU' },
+      { id: 'b', text: 'La OEA' },
+      { id: 'c', text: 'La UNESCO' },
+      { id: 'd', text: 'La OTAN' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'La Organización de Estados Americanos (OEA) condenó al régimen de Trujillo en 1960 por violaciones a los derechos humanos.',
+    tags: ['historia dominicana', 'trujillo', 'oea'],
+  },
+  {
+    id: 'soc-l9-q7', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l9', difficulty: 'avanzado',
+    prompt: '¿Qué presidente dominicano fue derrocado en 1963, poco después de asumir el poder?',
+    options: [
+      { id: 'a', text: 'Joaquín Balaguer' },
+      { id: 'b', text: 'Juan Bosch' },
+      { id: 'c', text: 'Ulises Heureaux' },
+      { id: 'd', text: 'Rafael Trujillo' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'Juan Bosch asumió la presidencia en 1963, pero fue derrocado ese mismo año por un golpe militar.',
+    tags: ['historia dominicana', 'juan bosch'],
+  },
+  {
+    id: 'soc-l9-q8', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l9', difficulty: 'avanzado',
+    prompt: '¿Qué característica definió la dictadura de Trujillo?',
+    options: [
+      { id: 'a', text: 'La libertad de prensa y de expresión.' },
+      { id: 'b', text: 'El culto a la personalidad, el terror y el control de la economía.' },
+      { id: 'c', text: 'La alternancia democrática en el poder.' },
+      { id: 'd', text: 'La descentralización del poder.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'La dictadura de Trujillo se basó en el culto a la personalidad, el terror, la censura y el control de la economía.',
+    tags: ['historia dominicana', 'trujillo'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1880,6 +1962,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 

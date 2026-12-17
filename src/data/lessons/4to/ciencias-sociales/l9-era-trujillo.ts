@@ -40,9 +40,10 @@ export const socialesL9: Lesson = {
     '1965: Guerra de Abril e intervención de EE. UU.',
     '1966-1978: gobierno de Joaquín Balaguer.',
   ],
-  questionIds: ['soc-l9-q1', 'soc-l9-q2', 'soc-l9-q3', 'soc-l9-q4', 'soc-l9-q5'],
+  questionIds: ['soc-l9-q1', 'soc-l9-q2', 'soc-l9-q3', 'soc-l9-q4', 'soc-l9-q5', 'soc-l9-q6', 'soc-l9-q7', 'soc-l9-q8'],
   reviewTips: [
     'Memoriza las fechas clave: 1930, 1937, 1961, 1963, 1965.',
     'Diferencia la dictadura de Trujillo de los gobiernos democráticos posteriores.',
   ],
 };
+
