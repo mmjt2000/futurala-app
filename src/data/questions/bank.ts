@@ -1636,6 +1636,73 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'K = °C + 273 = 27 + 273 = 300 K.',
     tags: ['gases', 'temperatura', 'kelvin'],
   },
+
+  // ===== LENGUA ESPAÑOLA L9: Poesía satírica y novela =====
+  {
+    id: 'len-l9-q1', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l9', difficulty: 'basico',
+    prompt: '¿Qué es la poesía satírica?',
+    options: [
+      { id: 'a', text: 'Poesía que alaba a los héroes.' },
+      { id: 'b', text: 'Poesía que critica con humor, ironía o burla.' },
+      { id: 'c', text: 'Poesía que narra batallas.' },
+      { id: 'd', text: 'Poesía religiosa.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'La poesía satírica critica con humor, ironía o burla los defectos sociales y políticos.',
+    tags: ['poesia satirica'],
+  },
+  {
+    id: 'len-l9-q2', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l9', difficulty: 'basico',
+    prompt: '¿Quién es el máximo representante de la poesía satírica dominicana?',
+    options: [
+      { id: 'a', text: 'Juan Antonio Alix' },
+      { id: 'b', text: 'Juan Bosch' },
+      { id: 'c', text: 'Salomé Ureña' },
+      { id: 'd', text: 'Pedro Mir' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'Juan Antonio Alix (1833-1918) es el principal poeta satírico dominicano.',
+    tags: ['poesia satirica', 'juan antonio alix'],
+  },
+  {
+    id: 'len-l9-q3', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l9', difficulty: 'intermedio',
+    prompt: '¿Cuántos versos tiene una décima espinela?',
+    options: [
+      { id: 'a', text: '4' },
+      { id: 'b', text: '8' },
+      { id: 'c', text: '10' },
+      { id: 'd', text: '14' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'La décima espinela tiene 10 versos octosílabos con rima ABBAACCDDC.',
+    tags: ['poesia', 'decima espinela'],
+  },
+  {
+    id: 'len-l9-q4', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l9', difficulty: 'intermedio',
+    prompt: '¿Qué diferencia principal hay entre un cuento y una novela?',
+    options: [
+      { id: 'a', text: 'El cuento es más extenso y complejo.' },
+      { id: 'b', text: 'La novela es más extensa y desarrolla tramas y personajes más complejos.' },
+      { id: 'c', text: 'El cuento pertenece al género lírico.' },
+      { id: 'd', text: 'La novela no tiene narrador.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'La novela es más extensa y desarrolla tramas y personajes más complejos que el cuento.',
+    tags: ['novela', 'cuento'],
+  },
+  {
+    id: 'len-l9-q5', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l9', difficulty: 'avanzado',
+    prompt: '¿Cuál de las siguientes es una novela dominicana?',
+    options: [
+      { id: 'a', text: '"La Mañosa" de Juan Bosch' },
+      { id: 'b', text: '"El negro detrás de la oreja" de Juan Antonio Alix' },
+      { id: 'c', text: '"Hay un país en el mundo" de Pedro Mir' },
+      { id: 'd', text: '"Canto a la bandera" de Salomé Ureña' },
+    ],
+    correctOptionId: 'a',
+    explanation: '"La Mañosa" es una novela de Juan Bosch, representativa de la narrativa dominicana.',
+    tags: ['novela dominicana', 'juan bosch'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1649,6 +1716,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 
