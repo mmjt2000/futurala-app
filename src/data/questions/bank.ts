@@ -1569,6 +1569,73 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'Una pendiente negativa indica que la recta baja de izquierda a derecha.',
     tags: ['geometria analitica', 'pendiente'],
   },
+
+  // ===== CIENCIAS DE LA NATURALEZA L9: Termoquímica y gases =====
+  {
+    id: 'nat-l9-q1', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l9', difficulty: 'basico',
+    prompt: '¿Qué es una reacción exotérmica?',
+    options: [
+      { id: 'a', text: 'Una reacción que absorbe calor.' },
+      { id: 'b', text: 'Una reacción que libera calor.' },
+      { id: 'c', text: 'Una reacción que no intercambia energía.' },
+      { id: 'd', text: 'Una reacción que solo ocurre en gases.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'Una reacción exotérmica libera energía en forma de calor (ΔH < 0).',
+    tags: ['termoquimica', 'exotermica'],
+  },
+  {
+    id: 'nat-l9-q2', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l9', difficulty: 'basico',
+    prompt: '¿Qué representa la letra ΔH en termoquímica?',
+    options: [
+      { id: 'a', text: 'La presión del gas.' },
+      { id: 'b', text: 'El cambio de entalpía (calor liberado o absorbido).' },
+      { id: 'c', text: 'El volumen del recipiente.' },
+      { id: 'd', text: 'La temperatura en kelvin.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'ΔH es el cambio de entalpía e indica el calor liberado (negativo) o absorbido (positivo) en una reacción.',
+    tags: ['termoquimica', 'entalpia'],
+  },
+  {
+    id: 'nat-l9-q3', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l9', difficulty: 'intermedio',
+    prompt: '¿Cuál es la ecuación de la ley de los gases ideales?',
+    options: [
+      { id: 'a', text: 'P₁V₁ = P₂V₂' },
+      { id: 'b', text: 'PV = nRT' },
+      { id: 'c', text: 'V = m / d' },
+      { id: 'd', text: 'F = m × a' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'La ley de los gases ideales es PV = nRT, donde P es presión, V volumen, n moles, R constante y T temperatura en kelvin.',
+    tags: ['gases', 'ley de gases ideales'],
+  },
+  {
+    id: 'nat-l9-q4', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l9', difficulty: 'intermedio',
+    prompt: 'Un gas ocupa 2 L a 1 atm. Si la presión aumenta a 2 atm (temperatura constante), ¿cuál es el nuevo volumen?',
+    options: [
+      { id: 'a', text: '0.5 L' },
+      { id: 'b', text: '1 L' },
+      { id: 'c', text: '2 L' },
+      { id: 'd', text: '4 L' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'Ley de Boyle: P₁V₁ = P₂V₂ → 1×2 = 2×V₂ → V₂ = 1 L.',
+    tags: ['gases', 'ley de boyle'],
+  },
+  {
+    id: 'nat-l9-q5', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l9', difficulty: 'avanzado',
+    prompt: 'Si la temperatura de un gas es 27 °C, ¿cuál es su temperatura en kelvin?',
+    options: [
+      { id: 'a', text: '27 K' },
+      { id: 'b', text: '300 K' },
+      { id: 'c', text: '273 K' },
+      { id: 'd', text: '127 K' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'K = °C + 273 = 27 + 273 = 300 K.',
+    tags: ['gases', 'temperatura', 'kelvin'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1582,6 +1649,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 
