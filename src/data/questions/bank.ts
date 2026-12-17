@@ -1301,6 +1301,73 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'El etino tiene un triple enlace C≡C y cumple CnH2n-2, por lo que es un alquino.',
     tags: ['quimica organica', 'alquinos'],
   },
+
+  // ===== CIENCIAS SOCIALES L8: República Dominicana 1865-1916 =====
+  {
+    id: 'soc-l8-q1', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l8', difficulty: 'basico',
+    prompt: '¿Quién gobernó de forma dictatorial en la República Dominicana entre 1882 y 1899?',
+    options: [
+      { id: 'a', text: 'Ulises Heureaux' },
+      { id: 'b', text: 'Juan Pablo Duarte' },
+      { id: 'c', text: 'Buenaventura Báez' },
+      { id: 'd', text: 'Rafael Trujillo' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'Ulises Heureaux ("Lilís") gobernó de forma dictatorial entre 1882 y 1899.',
+    tags: ['historia dominicana', 'heureaux'],
+  },
+  {
+    id: 'soc-l8-q2', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l8', difficulty: 'basico',
+    prompt: '¿Qué acontecimiento marcó el inicio de la ocupación militar estadounidense en 1916?',
+    options: [
+      { id: 'a', text: 'La crisis política y la deuda externa del país.' },
+      { id: 'b', text: 'La independencia de Haití.' },
+      { id: 'c', text: 'La llegada de Colón.' },
+      { id: 'd', text: 'La Guerra de Restauración.' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'La inestabilidad política y la deuda externa llevaron a EE. UU. a ocupar militarmente el país en 1916.',
+    tags: ['historia dominicana', 'ocupacion americana'],
+  },
+  {
+    id: 'soc-l8-q3', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l8', difficulty: 'intermedio',
+    prompt: '¿Qué fue el Corolario Roosevelt?',
+    options: [
+      { id: 'a', text: 'Una ley dominicana sobre educación.' },
+      { id: 'b', text: 'Una política de EE. UU. que justificaba intervenir en países latinoamericanos.' },
+      { id: 'c', text: 'Un tratado entre España y Haití.' },
+      { id: 'd', text: 'Una constitución europea.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'El Corolario Roosevelt (1905) fue una política de EE. UU. que justificaba la intervención en asuntos internos de América Latina.',
+    tags: ['historia dominicana', 'corolario roosevelt'],
+  },
+  {
+    id: 'soc-l8-q4', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l8', difficulty: 'intermedio',
+    prompt: '¿Hasta qué año duró la ocupación militar estadounidense en la República Dominicana?',
+    options: [
+      { id: 'a', text: '1905' },
+      { id: 'b', text: '1916' },
+      { id: 'c', text: '1924' },
+      { id: 'd', text: '1930' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'La ocupación militar estadounidense duró desde 1916 hasta 1924.',
+    tags: ['historia dominicana', 'ocupacion americana'],
+  },
+  {
+    id: 'soc-l8-q5', subjectId: 'ciencias-sociales', grade: '4to', lessonId: 'soc-l8', difficulty: 'avanzado',
+    prompt: '¿Qué institución fue creada durante la ocupación americana y luego se convirtió en la policía y el ejército dominicano?',
+    options: [
+      { id: 'a', text: 'La Guardia Nacional' },
+      { id: 'b', text: 'La Trinitaria' },
+      { id: 'c', text: 'El Congreso Nacional' },
+      { id: 'd', text: 'La Universidad de Santo Domingo' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'La Guardia Nacional fue creada durante la ocupación y fue el germen de la policía y el ejército dominicano.',
+    tags: ['historia dominicana', 'guardia nacional'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1314,5 +1381,6 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
