@@ -15,6 +15,9 @@ import { socialesL3 } from './4to/ciencias-sociales/l3-edad-media-moderna';
 import { socialesL4 } from './4to/ciencias-sociales/l4-democracia';
 import { cienciasL3 } from './4to/ciencias-naturaleza/l3-biologia-celula';
 import { cienciasL4 } from './4to/ciencias-naturaleza/l4-quimica-atomos';
+import { mateL5 } from './4to/matematica/l5-estadistica';
+import { mateL6 } from './4to/matematica/l6-funciones-patrones';
+import { mateL7 } from './4to/matematica/l7-numeros-enteros';
 
 export const ALL_LESSONS: Lesson[] = [
   lenL1,
@@ -25,6 +28,9 @@ export const ALL_LESSONS: Lesson[] = [
   mateL2,
   mateL3,
   mateL4,
+  mateL5,
+  mateL6,
+  mateL7,
   socialesL1,
   socialesL2,
   socialesL3,
