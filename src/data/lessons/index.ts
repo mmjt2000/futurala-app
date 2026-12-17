@@ -22,6 +22,7 @@ import { mateL8 } from './4to/matematica/l8-trigonometria';
 import { cienciasL5 } from './4to/ciencias-naturaleza/l5-sistemas-cuerpo';
 import { cienciasL6 } from './4to/ciencias-naturaleza/l6-ecosistemas';
 import { cienciasL7 } from './4to/ciencias-naturaleza/l7-fuerza-movimiento';
+import { cienciasL8 } from './4to/ciencias-naturaleza/l8-quimica-organica';
 import { socialesL5 } from './4to/ciencias-sociales/l5-independencia';
 import { socialesL6 } from './4to/ciencias-sociales/l6-economia-rd';
 import { socialesL7 } from './4to/ciencias-sociales/l7-geografia-mundial';
@@ -59,6 +60,7 @@ export const ALL_LESSONS: Lesson[] = [
   cienciasL5,
   cienciasL6,
   cienciasL7,
+  cienciasL8,
 ];
 
 export function getLessonsBySubject(subjectId: string): Lesson[] {
@@ -68,4 +70,5 @@ export function getLessonsBySubject(subjectId: string): Lesson[] {
 export function getLessonById(id: string): Lesson | undefined {
   return ALL_LESSONS.find((l) => l.id === id);
 }
+
 

@@ -1234,6 +1234,73 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'tan(45°) = opuesto / adyacente = altura / 20. Como tan(45°) = 1, altura = 20 m.',
     tags: ['trigonometria', 'tangente', 'problema'],
   },
+
+  // ===== CIENCIAS DE LA NATURALEZA L8: Química orgánica =====
+  {
+    id: 'nat-l8-q1', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l8', difficulty: 'basico',
+    prompt: '¿Cuántos enlaces covalentes puede formar el átomo de carbono?',
+    options: [
+      { id: 'a', text: '1' },
+      { id: 'b', text: '2' },
+      { id: 'c', text: '4' },
+      { id: 'd', text: '8' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'El carbono tiene 4 electrones de valencia y forma 4 enlaces covalentes.',
+    tags: ['quimica organica', 'carbono'],
+  },
+  {
+    id: 'nat-l8-q2', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l8', difficulty: 'basico',
+    prompt: '¿Qué es un hidrocarburo?',
+    options: [
+      { id: 'a', text: 'Un compuesto formado solo por carbono e hidrógeno.' },
+      { id: 'b', text: 'Un compuesto formado por oxígeno e hidrógeno.' },
+      { id: 'c', text: 'Una mezcla de metales.' },
+      { id: 'd', text: 'Un tipo de sal.' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'Los hidrocarburos son compuestos formados solo por carbono (C) e hidrógeno (H).',
+    tags: ['quimica organica', 'hidrocarburos'],
+  },
+  {
+    id: 'nat-l8-q3', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l8', difficulty: 'intermedio',
+    prompt: '¿Qué tipo de hidrocarburo es el metano (CH4)?',
+    options: [
+      { id: 'a', text: 'Alqueno' },
+      { id: 'b', text: 'Alquino' },
+      { id: 'c', text: 'Alcano' },
+      { id: 'd', text: 'Aromático' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'El metano (CH4) tiene solo enlaces simples C-H y cumple la fórmula CnH2n+2 (n=1), por lo que es un alcano.',
+    tags: ['quimica organica', 'alcanos'],
+  },
+  {
+    id: 'nat-l8-q4', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l8', difficulty: 'intermedio',
+    prompt: '¿Qué característica distingue a los alquenos?',
+    options: [
+      { id: 'a', text: 'Tienen solo enlaces simples C-C.' },
+      { id: 'b', text: 'Tienen al menos un doble enlace C=C.' },
+      { id: 'c', text: 'Tienen al menos un triple enlace C≡C.' },
+      { id: 'd', text: 'No contienen carbono.' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'Los alquenos tienen al menos un doble enlace entre dos carbonos (C=C).',
+    tags: ['quimica organica', 'alquenos'],
+  },
+  {
+    id: 'nat-l8-q5', subjectId: 'ciencias-naturaleza', grade: '4to', lessonId: 'nat-l8', difficulty: 'avanzado',
+    prompt: 'El etino (C2H2) tiene un triple enlace entre sus carbonos. ¿A qué grupo de hidrocarburos pertenece?',
+    options: [
+      { id: 'a', text: 'Alcano' },
+      { id: 'b', text: 'Alqueno' },
+      { id: 'c', text: 'Alquino' },
+      { id: 'd', text: 'Cicloalcano' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'El etino tiene un triple enlace C≡C y cumple CnH2n-2, por lo que es un alquino.',
+    tags: ['quimica organica', 'alquinos'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1247,4 +1314,5 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
