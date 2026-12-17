@@ -21,6 +21,9 @@ import { mateL7 } from './4to/matematica/l7-numeros-enteros';
 import { cienciasL5 } from './4to/ciencias-naturaleza/l5-sistemas-cuerpo';
 import { cienciasL6 } from './4to/ciencias-naturaleza/l6-ecosistemas';
 import { cienciasL7 } from './4to/ciencias-naturaleza/l7-fuerza-movimiento';
+import { socialesL5 } from './4to/ciencias-sociales/l5-independencia';
+import { socialesL6 } from './4to/ciencias-sociales/l6-economia-rd';
+import { socialesL7 } from './4to/ciencias-sociales/l7-geografia-mundial';
 
 export const ALL_LESSONS: Lesson[] = [
   lenL1,
@@ -38,6 +41,9 @@ export const ALL_LESSONS: Lesson[] = [
   socialesL2,
   socialesL3,
   socialesL4,
+  socialesL5,
+  socialesL6,
+  socialesL7,
   cienciasL1,
   cienciasL2,
   cienciasL3,
