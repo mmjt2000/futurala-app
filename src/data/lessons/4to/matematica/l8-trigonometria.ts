@@ -40,9 +40,10 @@ export const mateL8: Lesson = {
     'Pitágoras: c² = a² + b².',
     'Valores notables: 30°, 45°, 60°.',
   ],
-  questionIds: ['mate-l8-q1', 'mate-l8-q2', 'mate-l8-q3', 'mate-l8-q4', 'mate-l8-q5'],
+  questionIds: ['mate-l8-q1', 'mate-l8-q2', 'mate-l8-q3', 'mate-l8-q4', 'mate-l8-q5', 'mate-l8-q6', 'mate-l8-q7', 'mate-l8-q8'],
   reviewTips: [
     'Memoriza los valores de seno y coseno para 30°, 45° y 60°.',
     'Dibuja siempre el triángulo rectángulo e identifica opuesto, adyacente e hipotenusa.',
   ],
 };
+

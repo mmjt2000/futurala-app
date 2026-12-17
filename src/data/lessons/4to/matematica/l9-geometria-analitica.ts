@@ -38,9 +38,10 @@ export const mateL9: Lesson = {
     'Pendiente: m = (y₂-y₁)/(x₂-x₁).',
     'Pendiente positiva: sube; negativa: baja; cero: horizontal.',
   ],
-  questionIds: ['mate-l9-q1', 'mate-l9-q2', 'mate-l9-q3', 'mate-l9-q4', 'mate-l9-q5'],
+  questionIds: ['mate-l9-q1', 'mate-l9-q2', 'mate-l9-q3', 'mate-l9-q4', 'mate-l9-q5', 'mate-l9-q6', 'mate-l9-q7', 'mate-l9-q8'],
   reviewTips: [
     'Dibuja siempre el plano cartesiano para ubicar los puntos.',
     'Aplica las fórmulas paso a paso, sin saltarte las restas.',
   ],
 };
+

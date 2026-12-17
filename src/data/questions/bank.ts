@@ -1703,6 +1703,88 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: '"La Mañosa" es una novela de Juan Bosch, representativa de la narrativa dominicana.',
     tags: ['novela dominicana', 'juan bosch'],
   },
+
+  // ===== MATEMÁTICAS L8 (refuerzo): Trigonometría =====
+  {
+    id: 'mate-l8-q6', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l8', difficulty: 'intermedio',
+    prompt: '¿Cuál es el valor de sen(45°)?',
+    options: [
+      { id: 'a', text: '1/2' },
+      { id: 'b', text: '√2/2' },
+      { id: 'c', text: '√3/2' },
+      { id: 'd', text: '1' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'sen(45°) = √2/2 ≈ 0.707, un valor notable.',
+    tags: ['trigonometria', 'seno', 'angulo notable'],
+  },
+  {
+    id: 'mate-l8-q7', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l8', difficulty: 'avanzado',
+    prompt: 'Si tan(θ) = 3/4 y el cateto adyacente mide 8 cm, ¿cuánto mide el cateto opuesto?',
+    options: [
+      { id: 'a', text: '4 cm' },
+      { id: 'b', text: '6 cm' },
+      { id: 'c', text: '10 cm' },
+      { id: 'd', text: '12 cm' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'tan(θ) = opuesto/adyacente → 3/4 = opuesto/8 → opuesto = 8×3/4 = 6 cm.',
+    tags: ['trigonometria', 'tangente'],
+  },
+  {
+    id: 'mate-l8-q8', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l8', difficulty: 'avanzado',
+    prompt: 'Un triángulo rectángulo tiene un cateto opuesto de 6 cm y una hipotenusa de 10 cm. ¿Cuál es el seno del ángulo?',
+    options: [
+      { id: 'a', text: '0.5' },
+      { id: 'b', text: '0.6' },
+      { id: 'c', text: '0.8' },
+      { id: 'd', text: '1.0' },
+    ],
+    correctOptionId: 'b',
+    explanation: 'sen(θ) = opuesto/hipotenusa = 6/10 = 0.6.',
+    tags: ['trigonometria', 'seno'],
+  },
+
+  // ===== MATEMÁTICAS L9 (refuerzo): Geometría analítica =====
+  {
+    id: 'mate-l9-q6', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l9', difficulty: 'intermedio',
+    prompt: '¿Cuál es la distancia entre el origen (0,0) y el punto P(3,4)?',
+    options: [
+      { id: 'a', text: '3' },
+      { id: 'b', text: '4' },
+      { id: 'c', text: '5' },
+      { id: 'd', text: '7' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'd = √((3-0)² + (4-0)²) = √(9 + 16) = √25 = 5.',
+    tags: ['geometria analitica', 'distancia'],
+  },
+  {
+    id: 'mate-l9-q7', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l9', difficulty: 'avanzado',
+    prompt: '¿Cuál es la pendiente de la recta que pasa por los puntos A(2, 5) y B(6, 13)?',
+    options: [
+      { id: 'a', text: '2' },
+      { id: 'b', text: '4' },
+      { id: 'c', text: '1/2' },
+      { id: 'd', text: '8' },
+    ],
+    correctOptionId: 'a',
+    explanation: 'm = (13-5)/(6-2) = 8/4 = 2.',
+    tags: ['geometria analitica', 'pendiente'],
+  },
+  {
+    id: 'mate-l9-q8', subjectId: 'matematicas', grade: '4to', lessonId: 'mate-l9', difficulty: 'avanzado',
+    prompt: 'Si una recta es vertical, ¿qué pasa con su pendiente?',
+    options: [
+      { id: 'a', text: 'Es cero.' },
+      { id: 'b', text: 'Es negativa.' },
+      { id: 'c', text: 'Es indefinida.' },
+      { id: 'd', text: 'Es siempre 1.' },
+    ],
+    correctOptionId: 'c',
+    explanation: 'En una recta vertical, x₂ = x₁, por lo que la división entre cero hace la pendiente indefinida.',
+    tags: ['geometria analitica', 'pendiente'],
+  },
 ];
 
 export function getQuestionsForLesson(lessonId: string): Question[] {
@@ -1716,6 +1798,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 
