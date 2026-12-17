@@ -9,7 +9,7 @@ import type { Question, SubjectId } from '../../data/types';
 // On passera à 42/168 quand la banque aura assez de questions par matière.
 const DISTRIBUTION: { subjectId: SubjectId; count: number; name: string }[] = [
   { subjectId: 'lengua-espanola', count: 10, name: 'Lengua Española' },
-  { subjectId: 'matematica', count: 10, name: 'Matemática' },
+  { subjectId: 'matematicas', count: 10, name: 'Matemática' },
   { subjectId: 'ciencias-sociales', count: 10, name: 'Ciencias Sociales' },
   { subjectId: 'ciencias-naturaleza', count: 10, name: 'Ciencias de la Naturaleza' },
 ];

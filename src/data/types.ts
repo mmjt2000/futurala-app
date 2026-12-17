@@ -26,7 +26,6 @@ export interface Option {
 export interface Question {
   id: string;
   subjectId: SubjectId;
-  grade: Grade;          // ← NOUVEAU : année scolaire
   lessonId: string;
   difficulty: Difficulty;
   prompt: string;
@@ -35,7 +34,7 @@ export interface Question {
   explanation: string;
   distractorsExplanation?: Record<string, string>;
   tags: string[];
-  image?: QuestionImage;
+  grade?: string;   // <-- ajouter ? ici
 }
 
 export interface Lesson {
