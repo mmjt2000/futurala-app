@@ -1,4 +1,4 @@
-import type { Lesson } from '../types';
+﻿import type { Lesson } from '../types';
 import { lenL1 } from './4to/lengua-espanola/l1-comprension';
 import { mateL1 } from './4to/matematica/l1-numeros';
 import { socialesL1 } from './4to/ciencias-sociales/l1-historia-rd';
@@ -18,6 +18,9 @@ import { cienciasL4 } from './4to/ciencias-naturaleza/l4-quimica-atomos';
 import { mateL5 } from './4to/matematica/l5-estadistica';
 import { mateL6 } from './4to/matematica/l6-funciones-patrones';
 import { mateL7 } from './4to/matematica/l7-numeros-enteros';
+import { cienciasL5 } from './4to/ciencias-naturaleza/l5-sistemas-cuerpo';
+import { cienciasL6 } from './4to/ciencias-naturaleza/l6-ecosistemas';
+import { cienciasL7 } from './4to/ciencias-naturaleza/l7-fuerza-movimiento';
 
 export const ALL_LESSONS: Lesson[] = [
   lenL1,
@@ -39,6 +42,9 @@ export const ALL_LESSONS: Lesson[] = [
   cienciasL2,
   cienciasL3,
   cienciasL4,
+  cienciasL5,
+  cienciasL6,
+  cienciasL7,
 ];
 
 export function getLessonsBySubject(subjectId: string): Lesson[] {
