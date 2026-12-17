@@ -1412,12 +1412,7 @@ export const ALL_QUESTIONS: Question[] = [
     tags: ['enteros', 'operaciones combinadas'],
   },      
   // ===== LENGUA ESPAÑOLA L5: Figuras literarias y poesía =====
-  {
-    id: 'len-l5-q1', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l5', difficulty: 'basico',
-    prompt: '¿Qué figura literaria hay en "Tus ojos son dos luceros"?',
-    options: [
-      { id: 'a', text: 'Símil' },
-      { id: 'b', text: 'Metáfora' },
+  { id: 'b', text: 'Metáfora' },
       { id: 'c', text: 'Hipérbole' },
       { id: 'd', text: 'Personificación' },
     ],
@@ -1425,12 +1420,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'Es una metáfora: compara los ojos con luceros sin usar "como".',
     tags: ['figuras literarias', 'metafora'],
   },
-  {
-    id: 'len-l5-q2', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l5', difficulty: 'basico',
-    prompt: '¿Cuál de las siguientes expresiones es un símil?',
-    options: [
-      { id: 'a', text: 'El viento susurraba.' },
-      { id: 'b', text: 'Es fuerte como un roble.' },
+  { id: 'b', text: 'Es fuerte como un roble.' },
       { id: 'c', text: 'Te lo dije un millón de veces.' },
       { id: 'd', text: 'Tus ojos son luceros.' },
     ],
@@ -1438,12 +1428,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'El símil usa "como" para comparar explícitamente.',
     tags: ['figuras literarias', 'simil'],
   },
-  {
-    id: 'len-l5-q3', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l5', difficulty: 'intermedio',
-    prompt: '¿Qué figura literaria hay en "El sol sonreía en las mañanas de verano"?',
-    options: [
-      { id: 'a', text: 'Metáfora' },
-      { id: 'b', text: 'Hipérbole' },
+  { id: 'b', text: 'Hipérbole' },
       { id: 'c', text: 'Personificación' },
       { id: 'd', text: 'Símil' },
     ],
@@ -1451,12 +1436,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'Se atribuye una acción humana (sonreír) al sol: personificación.',
     tags: ['figuras literarias', 'personificacion'],
   },
-  {
-    id: 'len-l5-q4', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l5', difficulty: 'intermedio',
-    prompt: '¿Qué es un verso?',
-    options: [
-      { id: 'a', text: 'Un conjunto de párrafos.' },
-      { id: 'b', text: 'Cada una de las líneas que forman un poema.' },
+  { id: 'b', text: 'Cada una de las líneas que forman un poema.' },
       { id: 'c', text: 'El título de un poema.' },
       { id: 'd', text: 'La moraleja de una fábula.' },
     ],
@@ -1464,12 +1444,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'El verso es cada línea de un poema; las estrofas agrupan versos.',
     tags: ['poesia', 'verso'],
   },
-  {
-    id: 'len-l5-q5', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l5', difficulty: 'avanzado',
-    prompt: '¿Qué figura literaria hay en "Te lo he dicho un millón de veces"?',
-    options: [
-      { id: 'a', text: 'Hipérbole' },
-      { id: 'b', text: 'Metáfora' },
+  { id: 'b', text: 'Metáfora' },
       { id: 'c', text: 'Símil' },
       { id: 'd', text: 'Personificación' },
     ],
@@ -1479,12 +1454,7 @@ export const ALL_QUESTIONS: Question[] = [
   },
 
   // ===== LENGUA ESPAÑOLA L6: Redacción y coherencia textual =====
-  {
-    id: 'len-l6-q1', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l6', difficulty: 'basico',
-    prompt: '¿Qué es la coherencia en un texto?',
-    options: [
-      { id: 'a', text: 'La cantidad de palabras.' },
-      { id: 'b', text: 'La organización lógica de las ideas.' },
+  { id: 'b', text: 'La organización lógica de las ideas.' },
       { id: 'c', text: 'El uso de muchas comas.' },
       { id: 'd', text: 'La longitud de los párrafos.' },
     ],
@@ -1492,12 +1462,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'La coherencia es la organización lógica de las ideas para que el texto tenga sentido.',
     tags: ['redaccion', 'coherencia'],
   },
-  {
-    id: 'len-l6-q2', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l6', difficulty: 'basico',
-    prompt: '¿Cuál es la estructura básica de un texto?',
-    options: [
-      { id: 'a', text: 'Título y autor.' },
-      { id: 'b', text: 'Introducción, desarrollo y conclusión.' },
+  { id: 'b', text: 'Introducción, desarrollo y conclusión.' },
       { id: 'c', text: 'Inicio, nudo y desenlace.' },
       { id: 'd', text: 'Párrafo único.' },
     ],
@@ -1505,12 +1470,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'La estructura básica de un texto es introducción, desarrollo y conclusión.',
     tags: ['redaccion', 'estructura'],
   },
-  {
-    id: 'len-l6-q3', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l6', difficulty: 'intermedio',
-    prompt: '¿Qué conector indica contraste?',
-    options: [
-      { id: 'a', text: 'Además' },
-      { id: 'b', text: 'Sin embargo' },
+  { id: 'b', text: 'Sin embargo' },
       { id: 'c', text: 'Porque' },
       { id: 'd', text: 'Por lo tanto' },
     ],
@@ -1518,12 +1478,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: '"Sin embargo" introduce una idea que contrasta con la anterior.',
     tags: ['redaccion', 'conectores'],
   },
-  {
-    id: 'len-l6-q4', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l6', difficulty: 'intermedio',
-    prompt: 'Elige el conector adecuado: "Estudié mucho; ___, aprobé el examen."',
-    options: [
-      { id: 'a', text: 'sin embargo' },
-      { id: 'b', text: 'por lo tanto' },
+  { id: 'b', text: 'por lo tanto' },
       { id: 'c', text: 'además' },
       { id: 'd', text: 'también' },
     ],
@@ -1531,12 +1486,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'La segunda parte es consecuencia de la primera: "por lo tanto".',
     tags: ['redaccion', 'conectores'],
   },
-  {
-    id: 'len-l6-q5', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l6', difficulty: 'avanzado',
-    prompt: '¿Qué debe contener cada párrafo de un texto?',
-    options: [
-      { id: 'a', text: 'Varias ideas principales sin relación.' },
-      { id: 'b', text: 'Una idea principal apoyada por ideas secundarias.' },
+  { id: 'b', text: 'Una idea principal apoyada por ideas secundarias.' },
       { id: 'c', text: 'Solo una oración.' },
       { id: 'd', text: 'Únicamente conectores.' },
     ],
@@ -1546,12 +1496,7 @@ export const ALL_QUESTIONS: Question[] = [
   },
 
   // ===== LENGUA ESPAÑOLA L7: Literatura dominicana y universal =====
-  {
-    id: 'len-l7-q1', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l7', difficulty: 'basico',
-    prompt: '¿Cuáles son los tres grandes géneros literarios?',
-    options: [
-      { id: 'a', text: 'Cuento, novela y fábula' },
-      { id: 'b', text: 'Narrativo, lírico y dramático' },
+  { id: 'b', text: 'Narrativo, lírico y dramático' },
       { id: 'c', text: 'Poesía, ensayo y teatro' },
       { id: 'd', text: 'Comedia, tragedia y drama' },
     ],
@@ -1559,12 +1504,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'Los tres grandes géneros literarios son narrativo, lírico y dramático.',
     tags: ['literatura', 'generos'],
   },
-  {
-    id: 'len-l7-q2', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l7', difficulty: 'basico',
-    prompt: '¿A qué género pertenece una obra de teatro?',
-    options: [
-      { id: 'a', text: 'Narrativo' },
-      { id: 'b', text: 'Lírico' },
+  { id: 'b', text: 'Lírico' },
       { id: 'c', text: 'Dramático' },
       { id: 'd', text: 'Periodístico' },
     ],
@@ -1572,12 +1512,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'Las obras de teatro pertenecen al género dramático.',
     tags: ['literatura', 'dramatico'],
   },
-  {
-    id: 'len-l7-q3', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l7', difficulty: 'intermedio',
-    prompt: '¿Qué es una fábula?',
-    options: [
-      { id: 'a', text: 'Un poema de amor.' },
-      { id: 'b', text: 'Un relato breve con animales y moraleja.' },
+  { id: 'b', text: 'Un relato breve con animales y moraleja.' },
       { id: 'c', text: 'Una obra de teatro.' },
       { id: 'd', text: 'Una noticia periodística.' },
     ],
@@ -1585,12 +1520,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'La fábula es un relato breve con animales como personajes y una moraleja final.',
     tags: ['literatura', 'fabula'],
   },
-  {
-    id: 'len-l7-q4', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l7', difficulty: 'intermedio',
-    prompt: '¿Quién escribió "Don Quijote de la Mancha"?',
-    options: [
-      { id: 'a', text: 'William Shakespeare' },
-      { id: 'b', text: 'Miguel de Cervantes' },
+  { id: 'b', text: 'Miguel de Cervantes' },
       { id: 'c', text: 'Gabriel García Márquez' },
       { id: 'd', text: 'Juan Bosch' },
     ],
@@ -1598,12 +1528,7 @@ export const ALL_QUESTIONS: Question[] = [
     explanation: 'Don Quijote de la Mancha fue escrita por Miguel de Cervantes.',
     tags: ['literatura universal', 'cervantes'],
   },
-  {
-    id: 'len-l7-q5', subjectId: 'lengua-espanola', grade: '4to', lessonId: 'len-l7', difficulty: 'avanzado',
-    prompt: '¿Qué autor dominicano es reconocido como destacado cuentista?',
-    options: [
-      { id: 'a', text: 'Juan Bosch' },
-      { id: 'b', text: 'Pedro Mir' },
+  { id: 'b', text: 'Pedro Mir' },
       { id: 'c', text: 'Salomé Ureña' },
       { id: 'd', text: 'José Núñez de Cáceres' },
     ],
@@ -1624,6 +1549,7 @@ export function getQuestionsByGrade(grade: string): Question[] {
 export function getQuestionsBySubject(subjectId: string): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
 }
+
 
 
 
