@@ -1,7 +1,12 @@
 import { AppRouter } from './router';
+import { GradeProvider } from './store/gradeStore';
 
 function App() {
-  return <AppRouter />;
+  return (
+    <GradeProvider>
+      <AppRouter />
+    </GradeProvider>
+  );
 }
 
 export default App;
