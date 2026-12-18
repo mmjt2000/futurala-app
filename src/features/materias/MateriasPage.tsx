@@ -39,7 +39,7 @@ export function MateriasPage() {
               >
                 <div className="flex items-center justify-between gap-3">
                   <div>
-                    <p className="text-sm font-bold text-ink-900">{l.title}</p>
+                    <p className="text-sm font-bold text-ink-900">{l.order}. {l.title}</p>
                     <p className="text-xs text-ink-600 mt-1">{l.objective}</p>
                   </div>
                   <span className="text-sky-600 font-bold text-xs whitespace-nowrap">Ir →</span>
