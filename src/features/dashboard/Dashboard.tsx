@@ -4,6 +4,7 @@ import { PRUEBAS_NACIONALES } from '../../data/pruebas-nacionales';
 import { useProgress } from '../../store/progressStore';
 import { Link } from 'react-router-dom';
 import { motivationalPhrases } from '../../data/motivation';
+import { GradeSelector } from '../../components/GradeSelector';
 
 function ProgressBar({ value }: { value: number }) {
   const v = Math.max(0, Math.min(100, value));
@@ -44,7 +45,7 @@ export function Dashboard() {
           alt="Laeticia"
           className="w-20 h-20 rounded-full object-cover border-4 border-sky-200 shadow-md"
         />
-        <div>
+        <div className="flex-1">
           <p className="text-sky-700 text-sm font-medium">{getGreeting()}, {studentName}!</p>
           <h1 className="text-2xl font-bold text-ink-900 leading-tight">
             Tu futuro empieza hoy ✨
@@ -52,6 +53,9 @@ export function Dashboard() {
           <p className="text-ink-500 text-xs mt-1">
             Mi camino hacia la universidad.
           </p>
+          <div className="mt-2">
+            <GradeSelector />
+          </div>
         </div>
       </header>
 
