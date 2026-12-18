@@ -35,6 +35,10 @@ import { lenL6 } from './4to/lengua-espanola/l6-redaccion';
 import { lenL7 } from './4to/lengua-espanola/l7-literatura';
 import { lenL8 } from './4to/lengua-espanola/l8-generos-textuales';
 import { lenL9 } from './4to/lengua-espanola/l9-poesia-novela';
+import { mateL10 } from './4to/matematica/l10-sistemas-ecuaciones';
+import { cienciasL10 } from './4to/ciencias-naturaleza/l10-genetica';
+import { socialesL10 } from './4to/ciencias-sociales/l10-guerra-abril-balaguer';
+import { lenL10 } from './4to/lengua-espanola/l10-teatro-discurso';
 
 export const ALL_LESSONS: Lesson[] = [
   lenL1,
@@ -73,6 +77,10 @@ export const ALL_LESSONS: Lesson[] = [
   cienciasL7,
   cienciasL8,
   cienciasL9,
+  mateL10,
+  cienciasL10,
+  socialesL10,
+  lenL10,
 ];
 
 export function getLessonsBySubject(subjectId: string, grade?: string): Lesson[] {
