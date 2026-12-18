@@ -75,8 +75,10 @@ export const ALL_LESSONS: Lesson[] = [
   cienciasL9,
 ];
 
-export function getLessonsBySubject(subjectId: string): Lesson[] {
-  return ALL_LESSONS.filter((l) => l.subjectId === subjectId).sort((a, b) => a.order - b.order);
+export function getLessonsBySubject(subjectId: string, grade?: string): Lesson[] {
+  return ALL_LESSONS
+    .filter((l) => l.subjectId === subjectId && (!grade || l.grade === grade))
+    .sort((a, b) => a.order - b.order);
 }
 
 export function getLessonById(id: string): Lesson | undefined {
