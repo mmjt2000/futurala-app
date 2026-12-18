@@ -5,6 +5,7 @@ import { useProgress } from '../../store/progressStore';
 import { Link } from 'react-router-dom';
 import { motivationalPhrases } from '../../data/motivation';
 import { GradeSelector } from '../../components/GradeSelector';
+import { ALL_LESSONS } from '../../data/lessons';
 
 function ProgressBar({ value }: { value: number }) {
   const v = Math.max(0, Math.min(100, value));
@@ -18,7 +19,7 @@ function ProgressBar({ value }: { value: number }) {
 export function Dashboard() {
   const { studentName, dailyGoalMinutes, lessons } = useProgress();
   const completed = Object.values(lessons).filter((l) => l.completed).length;
-  const totalLessons = 16;
+  const totalLessons = ALL_LESSONS.length;
   const globalPct = Math.round((completed / totalLessons) * 100);
   const [showGuide, setShowGuide] = useState(false);
 
