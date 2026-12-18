@@ -1,36 +1,36 @@
-import type { Subject } from './types';
+import type { SubjectId } from './types';
 
-export const SUBJECTS: Subject[] = [
+export const SUBJECTS = [
   {
-    id: 'lengua-espanola',
+    id: 'lengua-espanola' as SubjectId,
     name: 'Lengua Española',
     shortName: 'Lengua',
     icon: '📖',
-    color: 'emerald',
-    description: 'Comprensión lectora, gramática, ortografía y literatura dominicana.',
+    color: '#3b82f6', // bleu
+    description: 'Comprensión, gramática, ortografía y literatura.',
   },
   {
-    id: 'matematicas',
+    id: 'matematicas' as SubjectId,
     name: 'Matemáticas',
     shortName: 'Mate',
     icon: '🔢',
-    color: 'blue',
-    description: 'Números, álgebra, geometría, proporcionalidad, estadística y probabilidad.',
+    color: '#10b981', // vert
+    description: 'Números, geometría, álgebra, estadística y trigonometría.',
   },
   {
-    id: 'ciencias-naturaleza',
+    id: 'ciencias-naturaleza' as SubjectId,
     name: 'Ciencias de la Naturaleza',
-    shortName: 'Ciencias',
+    shortName: 'Naturaleza',
     icon: '🔬',
-    color: 'amber',
-    description: 'Biología, Física y Química integradas (célula, materia, energía, ecosistemas).',
+    color: '#8b5cf6', // violet
+    description: 'Biología, química, física y cuerpo humano.',
   },
   {
-    id: 'ciencias-sociales',
+    id: 'ciencias-sociales' as SubjectId,
     name: 'Ciencias Sociales',
     shortName: 'Sociales',
-    icon: '🌎',
-    color: 'violet',
-    description: 'Historia dominicana y universal, geografía y formación cívica.',
+    icon: '🌍',
+    color: '#f59e0b', // orange/amber
+    description: 'Historia, geografía, economía y democracia.',
   },
 ];
