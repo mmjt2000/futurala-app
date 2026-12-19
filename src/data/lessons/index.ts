@@ -61,14 +61,10 @@ import { socialesL15 } from './4to/ciencias-sociales/l15-revolucion-industrial';
 import { lenL15 } from './4to/lengua-espanola/l15-resumen-sintesis';
 
 export const ALL_LESSONS: Lesson[] = [
-  lenL1, lenL2, lenL3, lenL4, lenL5, lenL6, lenL7, lenL8, lenL9, lenL10, lenL11, lenL12, lenL13, lenL14,
-  mateL1, mateL2, mateL3, mateL4, mateL5, mateL6, mateL7, mateL8, mateL9, mateL10,  mateL11, mateL12, mateL13, mateL14,
-  socialesL1, socialesL2, socialesL3, socialesL4, socialesL5, socialesL6, socialesL7, socialesL8, socialesL9, socialesL10, socialesL11, socialesL12, socialesL13, socialesL14,
-  cienciasL1, cienciasL2, cienciasL3, cienciasL4, cienciasL5, cienciasL6, cienciasL7, cienciasL8, cienciasL9, cienciasL10, cienciasL11, cienciasL12, cienciasL13, cienciasL14, 
-  mateL15,
-  cienciasL15,
-  socialesL15,
-  lenL15,
+  lenL1, lenL2, lenL3, lenL4, lenL5, lenL6, lenL7, lenL8, lenL9, lenL10, lenL11, lenL12, lenL13, lenL14, lenL15,
+  mateL1, mateL2, mateL3, mateL4, mateL5, mateL6, mateL7, mateL8, mateL9, mateL10,  mateL11, mateL12, mateL13, mateL14, mateL15,
+  socialesL1, socialesL2, socialesL3, socialesL4, socialesL5, socialesL6, socialesL7, socialesL8, socialesL9, socialesL10, socialesL11, socialesL12, socialesL13, socialesL14, socialesL15,
+  cienciasL1, cienciasL2, cienciasL3, cienciasL4, cienciasL5, cienciasL6, cienciasL7, cienciasL8, cienciasL9, cienciasL10, cienciasL11, cienciasL12, cienciasL13, cienciasL14, cienciasL15,
   
 ];
 
