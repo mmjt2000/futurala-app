@@ -48,7 +48,7 @@ export function SubjectsPage() {
                   <div className="absolute left-0 top-0 bottom-0 w-1.5" style={{ backgroundColor: subject.color }} />
                   <div className="flex justify-between items-start pl-2">
                     <div className="pr-4">
-                      <h3 className="font-semibold text-ink-900 text-[15px] leading-tight">{lesson.order}. {lesson.title}</h3>
+                      <h3 className="font-semibold text-ink-900 text-[15px] leading-tight">{l.order}. {l.title}</h3>
                       <p className="text-xs text-ink-500 mt-1 line-clamp-2">{lesson.objective}</p>
                     </div>
                     {isDone ? (
