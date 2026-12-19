@@ -47,6 +47,10 @@ import { mateL12 } from './4to/matematica/l12-numeros-complejos';
 import { cienciasL12 } from './4to/ciencias-naturaleza/l12-biomoleculas';
 import { socialesL12 } from './4to/ciencias-sociales/l12-identidad-cultural';
 import { lenL12 } from './4to/lengua-espanola/l12-carta-formal';
+import { mateL13 } from './4to/matematica/l13-medidas-dispersion';
+import { cienciasL13 } from './4to/ciencias-naturaleza/l13-endocrino-nervioso';
+import { socialesL13 } from './4to/ciencias-sociales/l13-derechos-humanos';
+import { lenL13 } from './4to/lengua-espanola/l13-argumentacion';
 
 export const ALL_LESSONS: Lesson[] = [
   lenL1,
@@ -97,6 +101,10 @@ export const ALL_LESSONS: Lesson[] = [
   cienciasL12,
   socialesL12,
   lenL12,
+  mateL13,
+  cienciasL13,
+  socialesL13,
+  lenL13,
 ];
 
 export function getLessonsBySubject(subjectId: string, grade?: string): Lesson[] {
