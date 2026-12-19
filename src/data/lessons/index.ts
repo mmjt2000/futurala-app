@@ -39,6 +39,10 @@ import { mateL10 } from './4to/matematica/l10-sistemas-ecuaciones';
 import { cienciasL10 } from './4to/ciencias-naturaleza/l10-genetica';
 import { socialesL10 } from './4to/ciencias-sociales/l10-guerra-abril-balaguer';
 import { lenL10 } from './4to/lengua-espanola/l10-teatro-discurso';
+import { mateL11 } from './4to/matematica/l11-ecuaciones-cuadraticas';
+import { cienciasL11 } from './4to/ciencias-naturaleza/l11-evolucion';
+import { socialesL11 } from './4to/ciencias-sociales/l11-geografia-humana';
+import { lenL11 } from './4to/lengua-espanola/l11-discurso-agradecimiento';
 
 export const ALL_LESSONS: Lesson[] = [
   lenL1,
@@ -81,6 +85,10 @@ export const ALL_LESSONS: Lesson[] = [
   cienciasL10,
   socialesL10,
   lenL10,
+  mateL11,
+  cienciasL11,
+  socialesL11,
+  lenL11,
 ];
 
 export function getLessonsBySubject(subjectId: string, grade?: string): Lesson[] {
