@@ -51,60 +51,17 @@ import { mateL13 } from './4to/matematica/l13-medidas-dispersion';
 import { cienciasL13 } from './4to/ciencias-naturaleza/l13-endocrino-nervioso';
 import { socialesL13 } from './4to/ciencias-sociales/l13-derechos-humanos';
 import { lenL13 } from './4to/lengua-espanola/l13-argumentacion';
+import { mateL14 } from './4to/matematica/l14-exponenciales-logaritmos';
+import { cienciasL14 } from './4to/ciencias-naturaleza/l14-optica';
+import { socialesL14 } from './4to/ciencias-sociales/l14-globalizacion';
+import { lenL14 } from './4to/lengua-espanola/l14-novela-cuento';
 
 export const ALL_LESSONS: Lesson[] = [
-  lenL1,
-  lenL2,
-  lenL3,
-  lenL4,
-  lenL5,
-  lenL6,
-  lenL7,
-  lenL8,
-  lenL9,
-  mateL1,
-  mateL2,
-  mateL3,
-  mateL4,
-  mateL5,
-  mateL6,
-  mateL7,
-  mateL8,
-  mateL9,
-  socialesL1,
-  socialesL2,
-  socialesL3,
-  socialesL4,
-  socialesL5,
-  socialesL6,
-  socialesL7,
-  socialesL8,
-  socialesL9,
-  cienciasL1,
-  cienciasL2,
-  cienciasL3,
-  cienciasL4,
-  cienciasL5,
-  cienciasL6,
-  cienciasL7,
-  cienciasL8,
-  cienciasL9,
-  mateL10,
-  cienciasL10,
-  socialesL10,
-  lenL10,
-  mateL11,
-  cienciasL11,
-  socialesL11,
-  lenL11,
-  mateL12,
-  cienciasL12,
-  socialesL12,
-  lenL12,
-  mateL13,
-  cienciasL13,
-  socialesL13,
-  lenL13,
+  lenL1, lenL2, lenL3, lenL4, lenL5, lenL6, lenL7, lenL8, lenL9, lenL10, lenL11, lenL12, lenL13, lenL14,
+  mateL1, mateL2, mateL3, mateL4, mateL5, mateL6, mateL7, mateL8, mateL9, mateL10,  mateL11, mateL12, mateL13, mateL14,
+  socialesL1, socialesL2, socialesL3, socialesL4, socialesL5, socialesL6, socialesL7, socialesL8, socialesL9, socialesL10, socialesL11, socialesL12, socialesL13, socialesL14,
+  cienciasL1, cienciasL2, cienciasL3, cienciasL4, cienciasL5, cienciasL6, cienciasL7, cienciasL8, cienciasL9, cienciasL10, cienciasL11, cienciasL12, cienciasL13, cienciasL14, 
+  
 ];
 
 export function getLessonsBySubject(subjectId: string, grade?: string): Lesson[] {
